@@ -137,7 +137,7 @@ Mobile marketplace app.
 
 ##  Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abderraouf_Lounis-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/abderraouf-lounis-4a45503a9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abderraouf_Lounis-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/abderraouf-lounis)
 [![Email](https://img.shields.io/badge/Email-raouflounis26@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:raouflounis26@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-raouf529-181717?style=flat&logo=github)](https://github.com/raouf529)
 
