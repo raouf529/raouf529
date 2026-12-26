@@ -1,9 +1,9 @@
-# Hi, I'm Raouf 
+# Hi, I'm Abderraouf 
 
 **Data Science & Machine Learning Student · Backend Developer**  
-3rd year Computer Science @ [EnSIA](https://www.ensia.edu.dz/) — National School of Artificial Intelligence, Algeria
+4th year Computer Science @ [ENSIA](https://www.ensia.edu.dz/) — National School of Artificial Intelligence, Algeria
 
-I enjoy building end-to-end ML pipelines, designing clean backend APIs, and turning raw data into useful predictions. Currently deepening my knowledge of deep learning and neural networks.
+I enjoy building end-to-end ML pipelines, designing clean backend APIs, and turning raw data into useful predictions. Currently focused on deep learning, especially NLP and computer vision.
 
 ---
 
@@ -13,20 +13,32 @@ I enjoy building end-to-end ML pipelines, designing clean backend APIs, and turn
 `Scikit-learn` `Pandas` `NumPy` `Matplotlib` `Seaborn` `miniRocket`  
 Regression · Classification · Clustering · Time Series · Feature Engineering · Cross-validation
 
+**Deep Learning**  
+`PyTorch` `torchvision` `TensorFlow` `Keras` `Hugging Face` `gensim` `NLTK`  
+NLP · Computer Vision · Transfer Learning · Fine-tuning
+
 **Web & Backend**  
 `Python` `FastAPI` `ExpressJS` `React` `HTML/CSS/JS` `REST APIs`
 
 **Databases**  
-`PostgreSQL` `OracleSQL`
-
-**Mobile**  
-`Flutter` `Dart` `Firebase`
+`MySQL` `OracleSQL`
 
 **Languages**  
-Proficient: `Python` `JavaScript` — Familiar: `C++` `Dart` `R` `SQL`
+Proficient: `Python` `JavaScript` — Familiar: `C++` `R` `SQL`
 
 **Tools**  
 `Git` `Jupyter` `VS Code`
+
+---
+
+## Deep Learning Projects
+
+| Project | Description | Result | Stack |
+|---|---|---|---|
+| [IMDB Sentiment Analysis](https://github.com/raouf529/sentiment_analysis_imdb_dataset) | Seven models compared, from TF-IDF baselines to a fine-tuned DistilBERT | Test acc: 92.2% (DistilBERT) | PyTorch, Hugging Face, Scikit-learn |
+| [Intel Image Classification](https://github.com/raouf529/intel-image-classification.git) | CNN from scratch vs fine-tuned ResNet18 on 6 scene classes, with error analysis that found label noise | Test acc: 93.4% (ResNet18) | PyTorch, torchvision |
+| [English to French Translation](https://github.com/raouf529/encoder_decoder_translator) | LSTM with attention vs transformer encoder-decoder | BLEU: 21.1 (transformer) | PyTorch, gensim, NLTK |
+| [Language Models](https://github.com/raouf529/language_model_comparaison) | Next-word prediction on WikiText-2: trigram, feed-forward, RNN, LSTM, transformer | Test perplexity: 131 (LSTM) | PyTorch, gensim |
 
 ---
 
@@ -40,22 +52,32 @@ Time-series classification of household appliances using **miniRocket** on elect
 
 | Project | Description | Metric | Stack |
 |---|---|---|---|
-| [Titanic Survival Prediction](https://github.com/raouf529/titanic_dataset) | End-to-end sklearn pipeline with custom feature engineering: titles, family size, cabin info | Acc: 77.99% | Scikit-learn, Pandas |
-| [Housing Price Prediction](https://github.com/raouf529/ames) | Regression on the Ames dataset with data cleaning and feature selection | RMSE: 0.136 (log) | Scikit-learn, Pandas |
 | [Oil Price Forecasting](https://github.com/raouf529/oil_price_analysis) | Time series model on historical oil price data with preprocessing and evaluation | RMSE: 5.79 | R |
-| [credit Card analysis](https://github.com/raouf529/credit_card_analysis) | use clustering to find types of credit card users | silhouette: 0.5 | Scikit-learn |
+| [Credit Card Analysis](https://github.com/raouf529/credit_card_analysis) | Clustering to find types of credit card users | Silhouette: 0.5 | Scikit-learn |
 
 
 ---
 
-##  Web + ML Projects
+##  Web Projects
 
 | Project | Description | Metric | Stack |
 |---|---|---|---|
 | [Used Car Price Predictor](https://github.com/raouf529/used_cars) | Full-stack app — HTML/CSS/JS frontend + FastAPI backend serving a regression model | RMSE: 0.13 | FastAPI, Scikit-learn |
 | [Spam Detection Website](https://github.com/raouf529/spam-detection) | Text classification model (NB/SVM) served via FastAPI with a clean web UI | Acc: 0.98 | FastAPI, Scikit-learn |
-| [Weather Website](https://github.com/raouf529/weather_website) | Real-time weather app using a public weather API | — | HTML, CSS, JS |
-| [fake news Detection](https://github.com/raouf529/fake-newdetector) | Lexical/stylometric classifier for fake news detection | accuracy: 0.97 | Scikit-learn, XGBoost, react, fastapi |
+| [Multiplayer Chess Game](https://github.com/raouf529/Multi-players-Chess-Game.git) | Two-player chess game in the browser, deployed on Vercel | — | React, Vite, JavaScript, CSS |
+| [Fake News Detection](https://github.com/raouf529/fake-newdetector) | Lexical/stylometric classifier for fake news detection | Acc: 0.97 | Scikit-learn, XGBoost, React, FastAPI |
+---
+
+## Internship Project
+
+### Leave Management System · Summer Internship · Private repository
+Web application that manages employee leave requests and balances, designed to replace a manual, spreadsheet-based process.
+
+- Multi-level approval workflow following the organization's hierarchy
+- Leave balances tracked per fiscal year, using the oldest days first
+- JWT authentication and role-based access
+
+`React` `Express` `MySQL`
 
 ---
 
